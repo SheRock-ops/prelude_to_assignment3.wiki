@@ -1,1 +1,3 @@
 Welcome to the prelude_to_assignment3 wiki!
+This space provides an organized overview of the project’s purpose, structure, and supporting documentation. Use the navigation panel to explore details about the project’s background, verification steps, creator information, and licensing.
+This wiki is designed to give contributors, reviewers, and users a clear understanding of how the project works and how to engage with it effectively.
